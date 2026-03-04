@@ -1,0 +1,52 @@
+{
+  "client_id": "0a6bb90f-69f7-427b-afb9-80f527b2f31f",
+  "session_timestamp": "2026-03-04T13:56:44.911488",
+  "ss1_23_ref": "PRA SS1/23 \u00a74.2 \u2013 Model Risk Management",
+  "audit_log": [
+    {
+      "agent": "FORENSIC_INGESTOR",
+      "timestamp": "2026-03-04T13:54:25.550382",
+      "action": "CONTEXT_EXTRACTED_ONCE",
+      "text_length": 1869
+    },
+    {
+      "agent": "COMPLIANCE_CHECKER",
+      "timestamp": "2026-03-04T13:54:33.402896",
+      "action": "LOW_TOKEN_CHECK"
+    },
+    {
+      "agent": "JUNIOR_DRAFTER",
+      "timestamp": "2026-03-04T13:56:44.814776",
+      "action": "DRAFT_COMPLETE_LOW_TOKEN"
+    },
+    {
+      "agent": "FINALIZER",
+      "timestamp": "2026-03-04T13:56:44.907909",
+      "action": "FINALIZE_COMPLETE",
+      "sections_count": 4,
+      "conflicts_count": 2
+    }
+  ],
+  "entity_conflicts": [
+    {
+      "files": [
+        "Extracted Data",
+        "LBG Commercial Lending Annual Financials for FY24",
+        "LBG KYC Onboarding Report for UK Logistics Ltd"
+      ],
+      "mismatch_detail": "Revenue: Extracted data reports \u00a3145,000,000, but onboarding documentation noted initial revenue as \u00a3155,000,000 for FY24.",
+      "resolved": true,
+      "source_of_truth": "Extracted Data"
+    },
+    {
+      "files": [
+        "Extracted Data",
+        "LBG KYC Onboarding Report for UK Logistics Ltd"
+      ],
+      "mismatch_detail": "Ultimate Beneficial Owner (UBO) details: Initial documentation listed John Smith with 45% share, while the KYC report lists Jonathan Smythe-Jones with 55% share and Sarah Connor with 45% share.",
+      "resolved": true,
+      "source_of_truth": "LBG KYC Onboarding Report for UK Logistics Ltd"
+    }
+  ],
+  "section_count": 4
+}

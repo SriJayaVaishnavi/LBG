@@ -1,0 +1,22 @@
+{
+  "client_id": "bffc1df3-e22a-4599-aec7-9f12a993ade8",
+  "session_timestamp": "2026-03-04T14:40:22.353557",
+  "ss1_23_ref": "PRA SS1/23 \u00a74.2 \u2013 Model Risk Management",
+  "audit_log": [
+    {
+      "agent": "FORENSIC_INGESTOR",
+      "timestamp": "2026-03-04T14:40:20.302880",
+      "action": "CONTEXT_EXTRACTED_ONCE",
+      "text_length": 2109
+    },
+    {
+      "agent": "FINALIZER",
+      "timestamp": "2026-03-04T14:40:22.350024",
+      "action": "FINALIZE_COMPLETE",
+      "sections_count": 1,
+      "conflicts_count": 0
+    }
+  ],
+  "entity_conflicts": [],
+  "section_count": 1
+}

@@ -1,0 +1,56 @@
+{
+  "client_id": "0cb7e1c2-a685-4e0b-a548-79c2ba9f9144",
+  "session_timestamp": "2026-03-04T15:48:30.409701",
+  "ss1_23_ref": "PRA SS1/23 \u00a74.2 \u2013 Model Risk Management",
+  "audit_log": [
+    {
+      "agent": "FORENSIC_INGESTOR",
+      "timestamp": "2026-03-04T15:45:36.058615",
+      "action": "CONTEXT_EXTRACTED_ONCE",
+      "text_length": 1950
+    },
+    {
+      "agent": "COMPLIANCE_CHECKER",
+      "timestamp": "2026-03-04T15:45:44.500310",
+      "action": "LOW_TOKEN_CHECK"
+    },
+    {
+      "agent": "JUNIOR_DRAFTER",
+      "timestamp": "2026-03-04T15:48:16.301530",
+      "action": "DRAFT_COMPLETE_LOW_TOKEN"
+    },
+    {
+      "agent": "SHADOW_RISK_OFFICER",
+      "timestamp": "2026-03-04T15:48:30.399957",
+      "action": "CRITIQUE_COMPLETE_OPTIMIZED",
+      "sections_flagged": 4
+    },
+    {
+      "agent": "FINALIZER",
+      "timestamp": "2026-03-04T15:48:30.406970",
+      "action": "FINALIZE_COMPLETE",
+      "sections_count": 4,
+      "conflicts_count": 2
+    }
+  ],
+  "entity_conflicts": [
+    {
+      "files": [
+        "annual financial summary for FY24",
+        "LBG KYC ONBOARDING REPORT"
+      ],
+      "mismatch_detail": "Revenue reported in annual financial summary (\u00a3145,000,000) conflicts with revenue reported in initial onboarding documentation (\u00a3155,000,000) for FY24.",
+      "resolved": true,
+      "source_of_truth": "annual financial summary for FY24"
+    },
+    {
+      "files": [
+        "LBG KYC ONBOARDING REPORT"
+      ],
+      "mismatch_detail": "Conflicting Ultimate Beneficial Owner (UBO) details: Initial UBO listed as John Smith (45%) vs. later KYC report identifying Jonathan Smythe-Jones (55%) and Sarah Connor (45%).",
+      "resolved": true,
+      "source_of_truth": "LBG KYC ONBOARDING REPORT"
+    }
+  ],
+  "section_count": 4
+}

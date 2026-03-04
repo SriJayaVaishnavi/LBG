@@ -1,0 +1,42 @@
+{
+  "client_id": "ba67e5a2-2383-43b4-8a92-88f5a7efca6b",
+  "session_timestamp": "2026-03-04T14:36:15.954718",
+  "ss1_23_ref": "PRA SS1/23 \u00a74.2 \u2013 Model Risk Management",
+  "audit_log": [
+    {
+      "agent": "FORENSIC_INGESTOR",
+      "timestamp": "2026-03-04T14:35:02.483850",
+      "action": "CONTEXT_EXTRACTED_ONCE",
+      "text_length": 2207
+    },
+    {
+      "agent": "COMPLIANCE_CHECKER",
+      "timestamp": "2026-03-04T14:35:18.210105",
+      "action": "LOW_TOKEN_CHECK"
+    },
+    {
+      "agent": "JUNIOR_DRAFTER",
+      "timestamp": "2026-03-04T14:36:15.867225",
+      "action": "DRAFT_COMPLETE_LOW_TOKEN"
+    },
+    {
+      "agent": "FINALIZER",
+      "timestamp": "2026-03-04T14:36:15.950289",
+      "action": "FINALIZE_COMPLETE",
+      "sections_count": 4,
+      "conflicts_count": 1
+    }
+  ],
+  "entity_conflicts": [
+    {
+      "files": [
+        "ANNUAL FINANCIALS FY24",
+        "LBG KYC ONBOARDING REPORT for UK Logistics Ltd"
+      ],
+      "mismatch_detail": "Extracted Revenue \u00a3155,000,000 conflicts with the Annual Financials FY24 reporting Revenue at \u00a3145,000,000. The LBG KYC ONBOARDING REPORT also notes this discrepancy.",
+      "resolved": true,
+      "source_of_truth": "LBG KYC ONBOARDING REPORT for UK Logistics Ltd"
+    }
+  ],
+  "section_count": 4
+}

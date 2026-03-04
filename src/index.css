@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lbg-green: #006A4D;
+  --color-lbg-black: #000000;
+  --color-lbg-white: #FFFFFF;
+  --color-lbg-grey: #F2F2F2;
+  --color-lbg-amber: #FFBF00;
+  --color-lbg-red: #D32F2F;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-lbg-grey text-lbg-black font-sans;
+  }
+}
+
+.glass-panel {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-sm;
+}
+
+.lbg-card {
+  @apply bg-white border border-gray-200 rounded-xl shadow-sm overflow-hidden;
+}
+
+.status-pill {
+  @apply px-2 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider;
+}
+
+.status-red { @apply bg-red-100 text-red-700 border border-red-200; }
+.status-amber { @apply bg-amber-100 text-amber-700 border border-amber-200; }
+.status-green { @apply bg-emerald-100 text-emerald-700 border border-emerald-200; }
+
+.sidebar-item {
+  @apply flex items-center gap-3 px-4 py-3 text-sm font-medium transition-colors rounded-lg cursor-pointer;
+}
+
+.sidebar-item.active {
+  @apply bg-lbg-green text-white;
+}
+
+.sidebar-item:not(.active) {
+  @apply text-gray-600 hover:bg-gray-100;
+}

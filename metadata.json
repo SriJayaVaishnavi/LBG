@@ -1,0 +1,8 @@
+{
+  "name": "LBG Credit Memo CoPilot",
+  "description": "Industrial-grade agentic AI workspace for automating mid-market and corporate credit memo drafting for Lloyds Banking Group.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

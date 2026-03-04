@@ -1,0 +1,14 @@
+LBG KYC ONBOARDING REPORT
+Entity: UK Logistics Ltd
+Date: Oct 2025
+
+KYC/AML Checks: Satisfactory.
+Sanctions Screening: Clear.
+Ownership details verified via Companies House and external auditors.
+
+Ownership Details:
+Ultimate Beneficial Owner (UBO): Jonathan Smythe-Jones (55% share).
+Secondary Owner: Sarah Connor (45% share).
+
+Note: The revenue reported in the initial onboarding documentation was explicitly stated as £155,000,000 for the period ending FY24.
+Risk classification based on onboarding: High risk threshold due to complex ownership.

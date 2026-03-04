@@ -1,0 +1,49 @@
+{
+  "client_id": "2a2920ad-fd7e-4cfd-bfb4-d7bbdf34ff46",
+  "session_timestamp": "2026-03-04T14:04:24.311710",
+  "ss1_23_ref": "PRA SS1/23 \u00a74.2 \u2013 Model Risk Management",
+  "audit_log": [
+    {
+      "agent": "FORENSIC_INGESTOR",
+      "timestamp": "2026-03-04T14:03:35.252731",
+      "action": "CONTEXT_EXTRACTED_ONCE",
+      "text_length": 2249
+    },
+    {
+      "agent": "COMPLIANCE_CHECKER",
+      "timestamp": "2026-03-04T14:03:41.908203",
+      "action": "LOW_TOKEN_CHECK"
+    },
+    {
+      "agent": "JUNIOR_DRAFTER",
+      "timestamp": "2026-03-04T14:04:24.204597",
+      "action": "DRAFT_COMPLETE_LOW_TOKEN"
+    },
+    {
+      "agent": "FINALIZER",
+      "timestamp": "2026-03-04T14:04:24.310311",
+      "action": "FINALIZE_COMPLETE",
+      "sections_count": 4,
+      "conflicts_count": 2
+    }
+  ],
+  "entity_conflicts": [
+    {
+      "files": [
+        "Document Summary"
+      ],
+      "mismatch_detail": "Discrepancy in reported UBO details: John Smith (earlier note) vs Jonathan Smythe-Jones (LBG KYC report).",
+      "resolved": true,
+      "source_of_truth": "Document Summary"
+    },
+    {
+      "files": [
+        "Document Summary"
+      ],
+      "mismatch_detail": "Discrepancy in FY24 revenue figures: \u00a3145,000,000 (annual financials) vs \u00a3155,000,000 (onboarding documentation).",
+      "resolved": true,
+      "source_of_truth": "Document Summary"
+    }
+  ],
+  "section_count": 4
+}

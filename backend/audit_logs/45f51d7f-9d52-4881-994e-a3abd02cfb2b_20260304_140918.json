@@ -1,0 +1,50 @@
+{
+  "client_id": "45f51d7f-9d52-4881-994e-a3abd02cfb2b",
+  "session_timestamp": "2026-03-04T14:09:18.186551",
+  "ss1_23_ref": "PRA SS1/23 \u00a74.2 \u2013 Model Risk Management",
+  "audit_log": [
+    {
+      "agent": "FORENSIC_INGESTOR",
+      "timestamp": "2026-03-04T14:08:23.371716",
+      "action": "CONTEXT_EXTRACTED_ONCE",
+      "text_length": 1960
+    },
+    {
+      "agent": "COMPLIANCE_CHECKER",
+      "timestamp": "2026-03-04T14:08:41.063870",
+      "action": "LOW_TOKEN_CHECK"
+    },
+    {
+      "agent": "JUNIOR_DRAFTER",
+      "timestamp": "2026-03-04T14:09:18.091038",
+      "action": "DRAFT_COMPLETE_LOW_TOKEN"
+    },
+    {
+      "agent": "FINALIZER",
+      "timestamp": "2026-03-04T14:09:18.184554",
+      "action": "FINALIZE_COMPLETE",
+      "sections_count": 4,
+      "conflicts_count": 2
+    }
+  ],
+  "entity_conflicts": [
+    {
+      "files": [
+        "Current Financial Summary",
+        "Initial Onboarding Documentation"
+      ],
+      "mismatch_detail": "The reported revenue of \u00a3145,000,000 conflicts with the initial onboarding documentation which stated \u00a3155,000,000.",
+      "resolved": true,
+      "source_of_truth": "Current Financial Summary"
+    },
+    {
+      "files": [
+        "Ownership Records"
+      ],
+      "mismatch_detail": "Conflicting Ultimate Beneficial Owner details: One record lists John Smith (45% share), while another lists Jonathan Smythe-Jones (55% share) and Sarah Connor (45% share).",
+      "resolved": true,
+      "source_of_truth": "Ownership Records"
+    }
+  ],
+  "section_count": 4
+}

@@ -1,0 +1,51 @@
+{
+  "client_id": "212d4f08-c537-4ba4-a88f-dbd646dd73e4",
+  "session_timestamp": "2026-03-04T15:38:49.965655",
+  "ss1_23_ref": "PRA SS1/23 \u00a74.2 \u2013 Model Risk Management",
+  "audit_log": [
+    {
+      "agent": "FORENSIC_INGESTOR",
+      "timestamp": "2026-03-04T15:37:54.823950",
+      "action": "CONTEXT_EXTRACTED_ONCE",
+      "text_length": 2270
+    },
+    {
+      "agent": "COMPLIANCE_CHECKER",
+      "timestamp": "2026-03-04T15:38:01.541747",
+      "action": "LOW_TOKEN_CHECK"
+    },
+    {
+      "agent": "JUNIOR_DRAFTER",
+      "timestamp": "2026-03-04T15:38:48.986995",
+      "action": "DRAFT_COMPLETE_LOW_TOKEN"
+    },
+    {
+      "agent": "FINALIZER",
+      "timestamp": "2026-03-04T15:38:49.964658",
+      "action": "FINALIZE_COMPLETE",
+      "sections_count": 4,
+      "conflicts_count": 2
+    }
+  ],
+  "entity_conflicts": [
+    {
+      "files": [
+        "LBG COMMERCIAL LENDING - ANNUAL FINANCIALS FY24",
+        "LBG KYC ONBOARDING REPORT for UK Logistics Ltd"
+      ],
+      "mismatch_detail": "Revenue reported in Annual Financials is \u00a3145,000,000, but the KYC Onboarding Report states initial onboarding documentation reported \u00a3155,000,000 for FY24.",
+      "resolved": true,
+      "source_of_truth": "LBG COMMERCIAL LENDING - ANNUAL FINANCIALS FY24"
+    },
+    {
+      "files": [
+        "LBG COMMERCIAL LENDING - ANNUAL FINANCIALS FY24",
+        "LBG KYC ONBOARDING REPORT for UK Logistics Ltd"
+      ],
+      "mismatch_detail": "Initial Ownership Structure & Governance lists Ultimate Beneficial Owner (UBO) as John Smith (45% share). However, the KYC Onboarding Report identifies UBO as Jonathan Smythe-Jones (55% share) and Secondary Owner as Sarah Connor (45% share).",
+      "resolved": true,
+      "source_of_truth": "LBG KYC ONBOARDING REPORT for UK Logistics Ltd"
+    }
+  ],
+  "section_count": 4
+}
